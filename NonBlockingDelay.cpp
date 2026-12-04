@@ -1,3 +1,9 @@
+/*
+NonBlockingDelay.cpp - Library for Creating NonBlockingDelays. 
+Created by Alex J. Wood, December 4, 2026.
+Released into the publc domain.
+*/
+
 #include "Arduino.h"
 #include "NonBlockingDelay.h"
 
@@ -30,6 +36,15 @@ bool NonBlockingDelay::ItTime()
   }
   else
   { 
+  Ready = false;
+  }
+  return Ready;
+}
+
+void NonBlockingDelay::SetInterval(int Interval)
+{
+	Time = Interval; 
+}
   Ready = false;
   }
   return Ready;
