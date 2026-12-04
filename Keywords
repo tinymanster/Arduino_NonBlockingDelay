@@ -1,0 +1,6 @@
+NonBlockingDelay To initilize the object 
+
+Functions:
+begin() assigns the varibles to hardware
+ItTime() checks to see if enough time has passed, If so outputs true
+SetInterval(int Interval) Allows you to change the interval.
